@@ -1,0 +1,23 @@
+# --- Core Libraries for AI and Computer Vision ---
+# TensorFlow is the backend for the FER model. Version 2.10 is stable and has wide support.
+tensorflow==2.10.1
+# The main library for Face Emotion Recognition.
+fer==0.2.1
+# MTCNN is a more accurate face detector used by FER (mtcnn=True).
+mtcnn==0.1.1
+
+# --- Data Handling and Image Processing ---
+# Core library for numerical operations, required by almost all others.
+numpy==1.23.5
+# Essential for video capture, image manipulation, and display.
+opencv-python==4.8.0.74
+# Used for data analysis and creating the final cumulative chart.
+pandas==1.5.3
+
+# --- Visualization and Media I/O ---
+# Used for plotting the real-time and cumulative charts.
+matplotlib==3.7.1
+# Used to save the matplotlib chart animation as a GIF.
+imageio==2.31.1
+# A dependency for imageio to handle video/gif encoding efficiently.
+imageio-ffmpeg==0.4.8
